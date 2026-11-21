@@ -29,3 +29,6 @@ Videos for the Take Off International YouTube channel (Mon / Wed / Fri, 4:00 PM 
 | 2026-11-16 Mon | Short | ভিসা জালিয়াতি থেকে বাঁচার ৫টি উপায় (১৩ দেশের দূতাবাসের সতর্কবার্তা) | videos/2026-11-16_short_visa-fraud-warning.mp4 |
 | 2026-11-18 Wed | Video | ক্রোয়েশিয়া ওয়ার্ক ভিসা ২০২৬: নতুন আইন ও প্রসেস | videos/2026-11-18_video_croatia-work-visa.mp4 |
 | 2026-11-20 Fri | Short | জাপান SSW ভিসা: ভাষা ও দক্ষতা পরীক্ষা | videos/2026-11-20_short_japan-ssw.mp4 |
+| 2026-11-23 Mon | Short | ভিজিট ভিসায় কাজ: ৫টি বড় ঝুঁকি | videos/2026-11-23_short_visit-visa-work.mp4 |
+| 2026-11-25 Wed | Video | পোল্যান্ড ওয়ার্ক পারমিট ২০২৬: নতুন আইন ও প্রসেস | videos/2026-11-25_video_poland-work-permit.mp4 |
+| 2026-11-27 Fri | Short | কোরিয়া EPS ভিসা: সরকারি পথে যাওয়ার নিয়ম | videos/2026-11-27_short_korea-eps.mp4 |
