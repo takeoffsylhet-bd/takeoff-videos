@@ -32,3 +32,6 @@ Videos for the Take Off International YouTube channel (Mon / Wed / Fri, 4:00 PM 
 | 2026-11-23 Mon | Short | ভিজিট ভিসায় কাজ: ৫টি বড় ঝুঁকি | videos/2026-11-23_short_visit-visa-work.mp4 |
 | 2026-11-25 Wed | Video | পোল্যান্ড ওয়ার্ক পারমিট ২০২৬: নতুন আইন ও প্রসেস | videos/2026-11-25_video_poland-work-permit.mp4 |
 | 2026-11-27 Fri | Short | কোরিয়া EPS ভিসা: সরকারি পথে যাওয়ার নিয়ম | videos/2026-11-27_short_korea-eps.mp4 |
+| 2026-11-30 Mon | Short | চুক্তিপত্রে সই করার আগে ৫টি জিনিস দেখুন | videos/2026-11-30_short_contract-check.mp4 |
+| 2026-12-02 Wed | Video | সৌদি আরব ওয়ার্ক ভিসা ২০২৬: দক্ষতা যাচাই সনদ (SVP) | videos/2026-12-02_video_saudi-svp.mp4 |
+| 2026-12-04 Fri | Short | লিথুয়ানিয়া ওয়ার্ক ভিসা: আবেদন কোথায়? | videos/2026-12-04_short_lithuania-visa.mp4 |
